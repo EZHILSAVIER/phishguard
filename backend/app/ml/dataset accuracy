@@ -1,0 +1,26 @@
+# Model Evaluation on Integrated Datasets
+
+We evaluated the currently deployed ML model (`phishing_model.pkl`) against the system's seeded and mock datasets to determine its accuracy.
+
+## 1. Enron Spam Dataset (Subset)
+This dataset consists of 550 real-world emails fetched from the Hugging Face `SetFit/enron_spam` dataset, containing a mix of ham (safe) and spam (phishing) emails.
+
+**Overall Accuracy: 58.73%**
+
+| Class | Precision | Recall | F1-Score | Support |
+| :--- | :--- | :--- | :--- | :--- |
+| **Safe (0)** | 0.56 | 0.87 | 0.68 | 279 |
+| **Phishing (1)** | 0.69 | 0.30 | 0.42 | 271 |
+| *Macro Avg* | 0.62 | 0.58 | 0.55 | 550 |
+| *Weighted Avg* | 0.62 | 0.59 | 0.55 | 550 |
+
+> [!NOTE]
+> The model shows high recall for identifying Safe emails (87%), but struggles with detecting Phishing emails in this specific dataset (30% recall), relying more heavily on heuristics for the latter.
+
+## 2. Internal Mock Dataset
+This dataset consists of 30 handcrafted mock emails (27 safe, 10 phishing) used for local testing and demonstration purposes.
+
+**Overall Accuracy: 93.4%** (27 out of 30 correct)
+
+> [!TIP]
+> The current Random Forest model was trained on a specific subset of features. If higher accuracy is required, consider retraining the model using `backend/app/ml/train_model.py` with a larger, more diverse dataset, or adjusting the TF-IDF feature limits.

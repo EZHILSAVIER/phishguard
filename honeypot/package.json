@@ -1,0 +1,12 @@
+{
+    "name": "phishing-honeypot",
+    "version": "1.0.0",
+    "description": "Headless browser environment for analyzing phishing links",
+    "main": "detonator.js",
+    "scripts": {
+        "detonate": "node detonator.js"
+    },
+    "dependencies": {
+        "puppeteer": "^22.0.0"
+    }
+}

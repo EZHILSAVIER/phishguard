@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing & Social Engineering Detector",
+  "version": "1.0.0",
+  "description": "AI-powered phishing detection and education tool.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "identity"
+  ],
+  "host_permissions": [
+    "*://mail.google.com/*",
+    "*://outlook.live.com/*",
+    "http://localhost:8000/*"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://mail.google.com/*", "*://outlook.live.com/*"],
+      "js": ["src/content/contentScript.ts"]
+    }
+  ],
+  "background": {
+    "service_worker": "src/background/serviceWorker.ts",
+    "type": "module"
+  },
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "https://outlook.office.com/mail.read"
+    ]
+  }
+}

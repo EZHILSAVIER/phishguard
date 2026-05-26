@@ -1,0 +1,108 @@
+#root {
+  width: 350px;
+  min-height: 400px;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: #e0e0e0;
+  background-color: #1a1a1a;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.header {
+  padding: 16px;
+  background-color: #242424;
+  border-bottom: 1px solid #333;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #ff4444;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.content {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.email-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.email-item {
+  background: #2a2a2a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.2s;
+}
+
+.email-item:hover {
+  transform: translateY(-2px);
+  border-color: #ff4444;
+}
+
+.email-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 0.7rem;
+}
+
+.badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.badge.gmail { background: #ea4335; color: white; }
+.badge.outlook { background: #0078d4; color: white; }
+
+.email-subject {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.email-sender {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: #aaa;
+  word-break: break-all;
+}
+
+.analyze-btn {
+  width: 100%;
+  padding: 8px;
+  background: linear-gradient(45deg, #ff4444, #cc0000);
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.footer {
+  padding: 10px;
+  text-align: center;
+  font-size: 0.7rem;
+  color: #555;
+  border-top: 1px solid #333;
+}

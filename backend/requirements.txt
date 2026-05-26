@@ -1,0 +1,25 @@
+fastapi
+uvicorn
+python-multipart
+requests
+beautifulsoup4
+scikit-learn
+transformers
+torch
+playwright
+pydantic
+pydantic-settings
+# MongoDB
+motor
+pymongo
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt<5  # passlib 1.7.4 is incompatible with bcrypt 5.x
+# Google OAuth & Gmail API
+google-auth
+google-api-python-client
+httpx
+# Environment
+python-dotenv
+lime
